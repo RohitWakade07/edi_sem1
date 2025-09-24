@@ -12,7 +12,7 @@ const navItems = [
   { href: '/marketplace', label: 'Marketplace', icon: ShoppingCart },
   { href: '/contract-farming', label: 'Contract Farming', icon: FileText },
   { href: '/recommendations', label: 'Pesticide Recs', icon: Leaf },
-  { href: '/soil-health', label: 'Soil Health', icon: Tractor },
+  { href: '/soil-health', label: 'Soil & Crop Recs', icon: Tractor },
   { href: '/chat', label: 'Marathi Chatbot', icon: Bot },
 ];
 
