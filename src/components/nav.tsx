@@ -2,7 +2,7 @@
 
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { Bot, FileText, Home, Leaf, ShoppingCart } from 'lucide-react';
+import { Bot, FileText, Home, Leaf, ShoppingCart, Tractor } from 'lucide-react';
 
 import { SidebarContent, SidebarMenu, SidebarMenuItem, SidebarMenuButton } from '@/components/ui/sidebar';
 import { Icons } from '@/components/icons';
@@ -12,6 +12,7 @@ const navItems = [
   { href: '/marketplace', label: 'Marketplace', icon: ShoppingCart },
   { href: '/contract-farming', label: 'Contract Farming', icon: FileText },
   { href: '/recommendations', label: 'Pesticide Recs', icon: Leaf },
+  { href: '/soil-health', label: 'Soil Health', icon: Tractor },
   { href: '/chat', label: 'Marathi Chatbot', icon: Bot },
 ];
 

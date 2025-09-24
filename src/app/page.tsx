@@ -1,6 +1,6 @@
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
-import { Bot, FileText, Leaf, ShoppingCart } from 'lucide-react';
+import { Bot, FileText, Leaf, ShoppingCart, Tractor } from 'lucide-react';
 import Image from 'next/image';
 import Link from 'next/link';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
@@ -32,6 +32,12 @@ const features = [
   },
 ];
 
+const soilHealthData = {
+  rating: 82,
+  carbonFlux: 2.5,
+};
+
+
 export default function Home() {
   const heroImage = PlaceHolderImages.find(img => img.id === 'hero-image');
 
@@ -60,6 +66,33 @@ export default function Home() {
             <Link href="/marketplace">Explore Marketplace</Link>
           </Button>
         </div>
+      </section>
+
+      <section>
+        <Card>
+          <CardHeader>
+            <CardTitle className="font-headline flex items-center gap-2">
+              <Tractor className="h-6 w-6 text-primary" />
+              <span>Farm Dashboard</span>
+            </CardTitle>
+          </CardHeader>
+          <CardContent>
+             <Link href="/soil-health" className="block hover:no-underline">
+              <Card className="hover:shadow-lg transition-shadow duration-300 bg-primary/10">
+                <CardHeader>
+                  <CardTitle className="text-lg font-headline">Soil Biological Health</CardTitle>
+                </CardHeader>
+                <CardContent className="flex items-baseline gap-4">
+                  <p className="text-6xl font-bold text-primary">{soilHealthData.rating}</p>
+                  <div className="flex flex-col">
+                    <span className="text-xl text-muted-foreground">/ 100</span>
+                    <span className="text-sm text-muted-foreground mt-1">Based on NIDR sensor data</span>
+                  </div>
+                </CardContent>
+              </Card>
+            </Link>
+          </CardContent>
+        </Card>
       </section>
 
       <section>
