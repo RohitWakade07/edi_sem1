@@ -1,3 +1,52 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-image",
+      "description": "A lush green farm field under a clear blue sky.",
+      "imageUrl": "https://images.unsplash.com/photo-1612298389479-585588cab492?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxmYXJtJTIwZmllbGR8ZW58MHx8fHwxNzU4NTkwNzQ2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "farm field"
+    },
+    {
+      "id": "tomatoes",
+      "description": "A basket of fresh, red tomatoes.",
+      "imageUrl": "https://images.unsplash.com/photo-1683008952520-1e32a56a4f40?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxmcmVzaCUyMHRvbWF0b2VzfGVufDB8fHx8MTc1ODYwNzcyM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fresh tomatoes"
+    },
+    {
+      "id": "wheat",
+      "description": "A close-up of golden wheat stalks.",
+      "imageUrl": "https://images.unsplash.com/photo-1689118394506-fc28ffd08501?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxnb2xkZW4lMjB3aGVhdHxlbnwwfHx8fDE3NTg1OTc3OTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "golden wheat"
+    },
+    {
+      "id": "corn",
+      "description": "An ear of fresh corn with green husks.",
+      "imageUrl": "https://images.unsplash.com/photo-1701389780792-76f1786e0243?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxmcmVzaCUyMGNvcm58ZW58MHx8fHwxNzU4NjkzNDkzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fresh corn"
+    },
+    {
+      "id": "potatoes",
+      "description": "A pile of freshly harvested potatoes.",
+      "imageUrl": "https://images.unsplash.com/photo-1755169593882-54a911f0a59c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxoYXJ2ZXN0ZWQlMjBwb3RhdG9lc3xlbnwwfHx8fDE3NTg2OTM0OTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "harvested potatoes"
+    },
+    {
+      "id": "company-a",
+      "description": "Logo for an agricultural company.",
+      "imageUrl": "https://images.unsplash.com/photo-1562783912-21ad31ee2a83?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjb21wYW55JTIwbG9nb3xlbnwwfHx8fDE3NTg2NzI0MTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "company logo"
+    },
+    {
+      "id": "company-b",
+      "description": "Logo for a food processing company.",
+      "imageUrl": "https://images.unsplash.com/photo-1496200186974-4293800e2c20?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjb21wYW55JTIwbG9nb3xlbnwwfHx8fDE3NTg2NzI0MTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "company logo"
+    },
+    {
+      "id": "company-c",
+      "description": "Logo for a grain trading company.",
+      "imageUrl": "https://images.unsplash.com/photo-1620288627223-53302f4e8c74?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y29tcGFueSUyMGxvZ298ZW58MHx8fHwxNzU4NjcyNDE0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "company logo"
+    }
+  ]
 }
