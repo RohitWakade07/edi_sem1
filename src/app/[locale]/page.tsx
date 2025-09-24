@@ -2,7 +2,7 @@ import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Bot, FileText, Leaf, ShoppingCart, Tractor } from 'lucide-react';
 import Image from 'next/image';
-import { Link } from 'next-intl/navigation';
+import { Link } from '@/navigation';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { useTranslations } from 'next-intl';
 

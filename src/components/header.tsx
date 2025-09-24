@@ -8,7 +8,7 @@ import {
 import { Button } from '@/components/ui/button';
 import { Languages } from 'lucide-react';
 import { useLocale, useTranslations } from 'next-intl';
-import { usePathname, useRouter } from 'next-intl/navigation';
+import { usePathname, useRouter } from '@/navigation';
 import { SidebarTrigger } from '@/components/ui/sidebar';
 
 export function Header() {

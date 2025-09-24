@@ -1,6 +1,6 @@
 'use client';
 
-import { Link, usePathname } from 'next-intl/navigation';
+import { Link, usePathname } from '@/navigation';
 import { Bot, FileText, Home, Leaf, ShoppingCart, Tractor } from 'lucide-react';
 
 import { SidebarContent, SidebarMenu, SidebarMenuItem, SidebarMenuButton } from '@/components/ui/sidebar';
