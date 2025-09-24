@@ -10,7 +10,8 @@
     "pesticideRecs": "कीटकनाशक शिफारसी",
     "soilAndCropRecs": "माती आणि पीक शिफारसी",
     "marathiChatbot": "मराठी चॅटबॉट",
-    "appName": "कृषी सहायक"
+    "appName": "कृषी सहायक",
+    "profile": "प्रोफाइल"
   },
   "LanguageSwitcher": {
     "switchLanguage": "भाषा बदला",
@@ -126,5 +127,27 @@
     "send": "पाठवा",
     "error_toast_title": "त्रुटी",
     "error_toast_description": "प्रतिसाद मिळू शकला नाही. कृपया पुन्हा प्रयत्न करा."
+  },
+  "LoginPage": {
+    "title": "शेतकरी लॉगिन",
+    "description": "तुमच्या वैयक्तिक डॅशबोर्डमध्ये प्रवेश करा.",
+    "form_email": "ईमेल",
+    "form_email_placeholder": "तुम्ही@example.com",
+    "form_password": "पासवर्ड",
+    "form_password_placeholder": "••••••••",
+    "loginButton": "लॉगिन",
+    "toast_success_title": "लॉगिन यशस्वी झाले!",
+    "toast_success_description": "पुन्हा स्वागत आहे!",
+    "validation_email_invalid": "कृपया वैध ईमेल पत्ता प्रविष्ट करा.",
+    "validation_password_min": "पासवर्ड किमान ६ अक्षरांचा असणे आवश्यक आहे."
+  },
+  "ProfilePage": {
+    "title": "शेतकरी डॅशबोर्ड",
+    "description": "तुमचे वैयक्तिक शेतीचे अवलोकन.",
+    "logoutButton": "लॉगआउट",
+    "recentSales": "अलीकडील विक्री",
+    "soilHealth": "मातीचे आरोग्य",
+    "soilHealthRating": "एकूण जैविक आरोग्य निर्देशांक",
+    "cropRecommendations": "AI पीक शिफारसी"
   }
 }

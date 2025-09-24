@@ -10,7 +10,8 @@
     "pesticideRecs": "Pesticide Recs",
     "soilAndCropRecs": "Soil & Crop Recs",
     "marathiChatbot": "Marathi Chatbot",
-    "appName": "Krishi Sahayak"
+    "appName": "Krishi Sahayak",
+    "profile": "Profile"
   },
   "LanguageSwitcher": {
     "switchLanguage": "Switch language",
@@ -126,5 +127,27 @@
     "send": "Send",
     "error_toast_title": "Error",
     "error_toast_description": "Could not get a response. Please try again."
+  },
+  "LoginPage": {
+    "title": "Farmer Login",
+    "description": "Access your personalized dashboard.",
+    "form_email": "Email",
+    "form_email_placeholder": "you@example.com",
+    "form_password": "Password",
+    "form_password_placeholder": "••••••••",
+    "loginButton": "Login",
+    "toast_success_title": "Login Successful!",
+    "toast_success_description": "Welcome back!",
+    "validation_email_invalid": "Please enter a valid email address.",
+    "validation_password_min": "Password must be at least 6 characters."
+  },
+  "ProfilePage": {
+    "title": "Farmer Dashboard",
+    "description": "Your personal farming overview.",
+    "logoutButton": "Logout",
+    "recentSales": "Recent Sales",
+    "soilHealth": "Soil Health",
+    "soilHealthRating": "Overall biological health index",
+    "cropRecommendations": "AI Crop Recommendations"
   }
 }

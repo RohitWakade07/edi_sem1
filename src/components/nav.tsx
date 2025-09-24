@@ -1,7 +1,7 @@
 'use client';
 
 import { Link, usePathname } from '@/navigation';
-import { Bot, FileText, Home, Leaf, ShoppingCart, Tractor } from 'lucide-react';
+import { Bot, FileText, Home, Leaf, ShoppingCart, Tractor, User } from 'lucide-react';
 
 import { SidebarContent, SidebarMenu, SidebarMenuItem, SidebarMenuButton } from '@/components/ui/sidebar';
 import { Icons } from '@/components/icons';
@@ -18,6 +18,7 @@ export function Nav() {
     { href: '/recommendations', label: t('pesticideRecs'), icon: Leaf },
     { href: '/soil-health', label: t('soilAndCropRecs'), icon: Tractor },
     { href: '/chat', label: t('marathiChatbot'), icon: Bot },
+    { href: '/profile', label: t('profile'), icon: User },
   ];
 
 
